@@ -15,7 +15,7 @@ function main(): void {
     contents = fs.readFileSync(inputPath, 'utf8');
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : String(err);
-    console.error(`Error reading "${inputPath}": ${message}`);
+    console.error(`Unknown Error reading "${inputPath}": ${message}`);
     process.exit(1);
   }
 
@@ -27,7 +27,7 @@ function main(): void {
     fs.writeFileSync(outputPath, kept.join('\n') + '\n');
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : String(err);
-    console.error(`Error writing "${outputPath}": ${message}`);
+    console.error(`Unknown Error writing "${outputPath}": ${message}`);
     process.exit(1);
   }
 
