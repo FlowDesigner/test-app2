@@ -1,0 +1,21 @@
+{
+  "name": "cleanblanks",
+  "version": "1.0.0",
+  "description": "CLI that removes blank lines from a text file and writes the result to a new file.",
+  "type": "module",
+  "bin": {
+    "cleanblanks": "dist/cleanblanks.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
